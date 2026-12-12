@@ -168,6 +168,10 @@ npm test         # vitest; the CLI tests run dist/, so build first
 - Source and issues: https://github.com/rfcclub/hammerhead
 - Orca (the harness this tool plugs into): https://www.npmjs.com/package/@gotako/orca
 
+## Releasing
+
+Releases follow GitHub milestones and ship together with orca, seal, hammerhead and pilotfish. See [Releasing](docs/releasing.md).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
