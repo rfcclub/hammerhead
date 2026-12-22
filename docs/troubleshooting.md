@@ -4,7 +4,7 @@ Errors print to stderr as `Error: <message>` and the exit code is 1. Messages be
 
 ## Command not found
 
-**`hammerhead-debug: command not found`** after `npm install` in a project. A project install does not put the command on your `PATH`. Use `npx hammerhead-debug ...`, `./node_modules/.bin/hammerhead-debug ...`, or `npm install -g @gotako/hammerhead-debug`.
+**`hammerhead-debug: command not found`** after `npm install` in a project. A project install does not put the command on your `PATH`. Use `npx hammerhead-debug ...`, `./node_modules/.bin/hammerhead-debug ...`, or follow the [global installation instructions](../README.md#install).
 
 ## Usage errors
 
