@@ -1,6 +1,6 @@
 # Known limitations
 
-These are stated plainly so you can decide how much to trust a session. They describe the beta as of version 0.5.0-beta.5 plus the fix for issue #2.
+These are stated plainly so you can decide how much to trust a session. These limitations remain applicable in version 0.5.0.
 
 ## Fixed: the `dap` probe recorded failed or misplaced stops as evidence
 

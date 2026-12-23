@@ -1,6 +1,6 @@
 # hammerhead-debug
 
-> **Beta.** `npm install @gotako/hammerhead-debug`. Versions are prereleases (`0.5.0-beta.N`); the CLI, the session format and the library can change between betas.
+> **Stable 0.5.0.** Install the verified package from the [GitHub Release](https://github.com/rfcclub/hammerhead/releases/tag/v0.5.0). This release is not published to npm.
 
 A debugging CLI that keeps a written record of each debugging attempt and refuses to record a fix until one hypothesis has been marked CONFIRMED against a captured observation.
 
@@ -25,11 +25,11 @@ It ships as three things in one package:
 Requires Node.js 22 or newer.
 
 ```bash
-npm install --save-dev @gotako/hammerhead-debug   # in a project
+npm install --save-dev https://github.com/rfcclub/hammerhead/releases/download/v0.5.0/gotako-hammerhead-debug-0.5.0.tgz   # in a project
 npx hammerhead-debug --help
 
 # or install the command globally
-npm install -g @gotako/hammerhead-debug
+npm install -g https://github.com/rfcclub/hammerhead/releases/download/v0.5.0/gotako-hammerhead-debug-0.5.0.tgz
 hammerhead-debug --help
 ```
 
@@ -48,7 +48,7 @@ Create a project with a small bug. `total(100, 10)` should return 90 but subtrac
 
 ```bash
 mkdir demo && cd demo && git init -q && npm init -y >/dev/null
-npm install --save-dev @gotako/hammerhead-debug
+npm install --save-dev https://github.com/rfcclub/hammerhead/releases/download/v0.5.0/gotako-hammerhead-debug-0.5.0.tgz
 printf 'node_modules/\n.hammerhead-debug/\n' > .gitignore
 
 cat > cart.mjs <<'EOF'
